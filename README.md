@@ -2,7 +2,7 @@
 
 Aplikasi web belajar bahasa dengan **gamifikasi lengkap ala Duolingo**. Dibangun dengan React + Vite, mobile-first, antarmuka Bahasa Indonesia. Bahasa yang dipelajari: **Inggris 🇬🇧** dan **Prancis 🇫🇷**.
 
-## 🚀 Menjalankan
+## Menjalankan
 
 ```bash
 npm install
@@ -13,7 +13,7 @@ npm run preview  # preview hasil build
 
 > Catatan: Node 18+ diperlukan. Font playful (Baloo 2 & Nunito) dimuat dari Google Fonts saat online; jika offline akan fallback ke font sistem.
 
-## ✨ Fitur
+## Fitur
 
 ### Onboarding & Personalisasi
 - Kuis awal: pilih bahasa target, level (pemula/menengah/lanjutan), tujuan belajar.
@@ -53,7 +53,7 @@ npm run preview  # preview hasil build
 - **Practice Hub** dengan spaced repetition sederhana (SRS 4 level).
 - **Statistik** personal: grafik XP mingguan, kata dikuasai, dll.
 
-## 🗂️ Struktur Proyek
+## Struktur Proyek
 
 ```
 src/
@@ -84,7 +84,7 @@ src/
     ├── League.jsx, Quests.jsx, Profile.jsx, Shop.jsx, Stats.jsx
 ```
 
-## 🧩 Menambah Konten
+## Menambah Konten
 
 Data soal berbentuk JSON modular di `src/data/course.*.js`. Tambah unit/lesson/exercise cukup dengan menambah objek pada array — struktur `exercise` mengikuti field `type` (`mc`, `image`, `build`, `fill`, `match`, `listen`, `speak`).
 
